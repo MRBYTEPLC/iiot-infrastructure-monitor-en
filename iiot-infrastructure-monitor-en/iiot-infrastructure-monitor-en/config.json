@@ -1,0 +1,36 @@
+{
+  "poll_interval_ms": 1000,
+  "log_directory": "data",
+  "devices": [
+    {
+      "id": "EDGE-01",
+      "name": "Assembly Line 1 - CompactLogix PLC",
+      "location": "Plant A - Zone 1",
+      "sensors": {
+        "temperature_C": {"min": 18, "max": 95, "warn": 75, "crit": 90, "nominal": 45},
+        "vibration_mm_s": {"min": 0, "max": 12, "warn": 7, "crit": 10, "nominal": 2.5},
+        "pressure_bar": {"min": 0, "max": 10, "warn": 8, "crit": 9.3, "nominal": 5.5}
+      }
+    },
+    {
+      "id": "EDGE-02",
+      "name": "Multi-Spindle Torque Station",
+      "location": "Plant A - Zone 2",
+      "sensors": {
+        "temperature_C": {"min": 18, "max": 95, "warn": 70, "crit": 88, "nominal": 40},
+        "vibration_mm_s": {"min": 0, "max": 12, "warn": 6.5, "crit": 9.5, "nominal": 1.8},
+        "pressure_bar": {"min": 0, "max": 10, "warn": 7.5, "crit": 9.0, "nominal": 4.8}
+      }
+    },
+    {
+      "id": "EDGE-03",
+      "name": "Air Compressor - Machine Room",
+      "location": "Plant B - Utilities",
+      "sensors": {
+        "temperature_C": {"min": 18, "max": 110, "warn": 85, "crit": 100, "nominal": 60},
+        "vibration_mm_s": {"min": 0, "max": 15, "warn": 9, "crit": 12.5, "nominal": 3.2},
+        "pressure_bar": {"min": 0, "max": 12, "warn": 9.5, "crit": 11, "nominal": 7.2}
+      }
+    }
+  ]
+}

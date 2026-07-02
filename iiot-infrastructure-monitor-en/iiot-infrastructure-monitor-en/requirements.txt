@@ -1,0 +1,11 @@
+# Optional dependency. The app works with just Python's standard
+# library (tkinter, json, csv, threading, queue), except for the
+# Trends tab, which requires matplotlib.
+#
+# Install from Thonny: Tools > Manage packages > type
+# "matplotlib" > Install.
+#
+# Install from the command line:
+#   pip install -r requirements.txt
+
+matplotlib>=3.7
